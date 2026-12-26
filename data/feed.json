@@ -1,0 +1,77 @@
+{
+  "generatedAt": "2026-12-26T12:50:00+01:00",
+  "sources": {
+    "substack": "https://hervecuviliez.substack.com/feed",
+    "x": "X API user timeline for @hervecuviliez, excluding replies and reposts"
+  },
+  "substack": {
+    "title": "Deep Tech Signal by id4.vc",
+    "url": "https://hervecuviliez.substack.com/",
+    "description": "Daily market intelligence on AI, Robotics, and Space — thesis, market structure, and major deals. Curated by Hervé Cuviliez (Id4 Ventures).",
+    "items": [
+      {
+        "title": "Precision Beats Brute Force Across Every Stack",
+        "series": "Deep Tech Signal",
+        "date": "2026-12-25",
+        "publishedAt": "2026-12-25T06:18:05Z",
+        "subtitle": "Garry Tan and Nathan Lambert call time on bloated agent swarms, xAI bets on 1.8T looped models for Grok 4.8, Renesas builds humanoid silicon, and SpaceX reprioritizes launches for Pentagon orbit.",
+        "url": "https://hervecuviliez.substack.com/p/precision-beats-brute-force-across"
+      },
+      {
+        "title": "Regulating the Frontier, Owning the Factory",
+        "series": "Deep Tech Signal",
+        "date": "2026-12-24",
+        "publishedAt": "2026-12-24T06:00:03Z",
+        "subtitle": "OpenAI calls for a federal frontier-AI regulator as Congress tightens China chip controls, Tesla buys German precision tooling for Optimus, and space funding crosses $100B in 2026.",
+        "url": "https://hervecuviliez.substack.com/p/regulating-the-frontier-owning-the"
+      },
+      {
+        "title": "Closed Loops, Double Catches, and Platform Risk",
+        "series": "Deep Tech Signal",
+        "date": "2026-12-23",
+        "publishedAt": "2026-12-23T05:59:57Z",
+        "subtitle": "Anthropic eyes self-improving AI by summer as Gurley flags bio-IP risk, Figure deploys a 400-robot RL loop, and SpaceX nails Starship’s first double catch alongside Blue Origin’s $10B+ round.",
+        "url": "https://hervecuviliez.substack.com/p/closed-loops-double-catches-and-platform"
+      }
+    ]
+  },
+  "x": {
+    "handle": "hervecuviliez",
+    "url": "https://x.com/hervecuviliez",
+    "items": [
+      {
+        "id": "2136401619059200394",
+        "text": "Me to my agents when my @bot usage reset in a hour",
+        "rawText": "Me to my agents when my @bot usage reset in a hour https://t.co/9rIoNYSoBH",
+        "date": "2026-12-25",
+        "createdAt": "2026-12-25T10:00:13Z",
+        "url": "https://x.com/hervecuviliez/status/2136401619059200394",
+        "kind": "original",
+        "media": "gif"
+      },
+      {
+        "id": "2134935242255557041",
+        "text": "We are still curing cancer, right ?",
+        "rawText": "We are still curing cancer, right ? https://t.co/yKMyXzC5iI",
+        "date": "2026-12-21",
+        "createdAt": "2026-12-21T08:53:21Z",
+        "url": "https://x.com/hervecuviliez/status/2134935242255557041",
+        "kind": "quote",
+        "quoted": {
+          "author": "noclipepe",
+          "url": "https://x.com/noclipepe/status/2134341360639758490"
+        }
+      },
+      {
+        "id": "2133855143762497862",
+        "text": "The new No connection available! 😅",
+        "rawText": "The new No connection available! 😅 https://t.co/XpnRYcaSS9",
+        "date": "2026-12-18",
+        "createdAt": "2026-12-18T09:21:26Z",
+        "url": "https://x.com/hervecuviliez/status/2133855143762497862",
+        "kind": "original",
+        "media": "photo"
+      }
+    ]
+  }
+}
