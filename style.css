@@ -380,12 +380,12 @@ a.podcast-pill:hover .podcast-dot { background: var(--on-green); }
   overflow: hidden;
 }
 
-.issue-list, .post-list, .contact-list {
+.issue-list, .contact-list {
   list-style: none;
   margin: 0;
   padding: 0;
 }
-.issue-row, .post-row {
+.issue-row {
   display: grid;
   grid-template-columns: 118px minmax(0, 1fr) 36px;
   gap: 18px;
@@ -393,8 +393,7 @@ a.podcast-pill:hover .podcast-dot { background: var(--on-green); }
   padding: 26px 0 28px;
   border-top: 1px solid var(--line);
 }
-.issue-list li:last-child .issue-row,
-.post-list li:last-child .post-row { border-bottom: 1px solid var(--line); }
+.issue-list li:last-child .issue-row { border-bottom: 1px solid var(--line); }
 .row-date {
   font-family: var(--mono);
   font-size: 11px;
@@ -424,23 +423,8 @@ a.podcast-pill:hover .podcast-dot { background: var(--on-green); }
   padding-top: 6px;
   color: var(--ink);
 }
-.issue-row:hover .row-title,
-.post-row:hover .post-text { color: var(--green); }
-.issue-row:hover .row-arrow,
-.post-row:hover .row-arrow { color: var(--green); }
-.post-text {
-  font-size: clamp(26px, 3vw, 44px);
-  font-weight: 500;
-  letter-spacing: -.045em;
-  line-height: 1.05;
-}
-.post-meta {
-  font-family: var(--mono);
-  font-size: 11px;
-  letter-spacing: .03em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
+.issue-row:hover .row-title { color: var(--green); }
+.issue-row:hover .row-arrow { color: var(--green); }
 .section-cta { margin: 26px 0 48px; }
 
 .contact-section { padding-bottom: 20px; }
@@ -551,13 +535,13 @@ a.podcast-pill:hover .podcast-dot { background: var(--on-green); }
   .section-title { font-size: 11vw; }
   .section-intro-side p { font-size: 16px; }
   .podcast-pill { font-size: 10px !important; padding: 7px 10px 8px; }
-  .issue-row, .post-row {
+  .issue-row {
     grid-template-columns: 1fr 28px;
     gap: 8px 12px;
     padding: 20px 0 22px;
   }
   .row-date { grid-column: 1 / -1; padding-top: 0; }
-  .row-title, .post-text { font-size: 28px; }
+  .row-title { font-size: 28px; }
   .row-sub { font-size: 15px; }
   .contact-list a {
     grid-template-columns: 1fr 28px;
