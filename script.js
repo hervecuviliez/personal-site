@@ -36,34 +36,6 @@
     });
   }
 
-  function renderPosts(items) {
-    const list = document.getElementById("post-list");
-    if (!list || !Array.isArray(items) || !items.length) return;
-    list.replaceChildren();
-    items.slice(0, 3).forEach((item) => {
-      const li = document.createElement("li");
-      const a = el("a", "post-row");
-      a.href = item.url;
-      a.target = "_blank";
-      a.rel = "noopener";
-      const time = el("time", "row-date", formatDate(item.date));
-      time.dateTime = item.date;
-      const main = el("span", "row-main");
-      main.append(el("span", "post-text", item.text));
-      let meta = "";
-      if (item.kind === "quote" && item.quoted && item.quoted.author) meta = "Quoted @" + item.quoted.author;
-      else if (item.media === "gif") meta = "GIF";
-      else if (item.media === "photo") meta = "Photo";
-      else if (item.media === "video") meta = "Video";
-      if (meta) main.append(el("span", "post-meta", meta));
-      const arrow = el("span", "row-arrow", "↗");
-      arrow.setAttribute("aria-hidden", "true");
-      a.append(time, main, arrow);
-      li.append(a);
-      list.append(li);
-    });
-  }
-
   const LIVE_FEED_URL = "https://feed.hervecuviliez.com/feed.json";
   const LOCAL_FEED_URL = "data/feed.json";
 
@@ -79,7 +51,6 @@
     .then((data) => {
       if (!data) return;
       if (data.substack) renderIssues(data.substack.items);
-      if (data.x) renderPosts(data.x.items);
     })
     .catch(() => {});
 })();
