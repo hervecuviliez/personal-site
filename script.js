@@ -64,8 +64,18 @@
     });
   }
 
-  fetch("data/feed.json", { cache: "no-cache" })
-    .then((res) => (res.ok ? res.json() : null))
+  const LIVE_FEED_URL = "https://feed.hervecuviliez.com/feed.json";
+  const LOCAL_FEED_URL = "data/feed.json";
+
+  function loadFeed(url) {
+    return fetch(url, { cache: "no-cache" }).then((res) => {
+      if (!res.ok) throw new Error("Feed request failed");
+      return res.json();
+    });
+  }
+
+  loadFeed(LIVE_FEED_URL)
+    .catch(() => loadFeed(LOCAL_FEED_URL))
     .then((data) => {
       if (!data) return;
       if (data.substack) renderIssues(data.substack.items);
